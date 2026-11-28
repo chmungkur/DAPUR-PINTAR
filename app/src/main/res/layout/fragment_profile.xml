@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="@color/cream" ns0:fillViewport="true" ns0:clipToPadding="false">
+    <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:paddingStart="12dp" ns0:paddingEnd="12dp" ns0:paddingTop="12dp" ns0:paddingBottom="16dp">
+        <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="AKUN &amp; APLIKASI" ns0:textColor="@color/green" ns0:textSize="10sp" ns0:textStyle="bold" ns0:letterSpacing="0.09" />
+        <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="5dp" ns0:text="Profil" ns0:textColor="@color/charcoal" ns0:textSize="25sp" ns0:textStyle="bold" />
+        <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="2dp" ns0:text="Informasi, aktivitas, dan pengaturan aplikasi." ns0:textColor="@color/text_secondary" ns0:textSize="12sp" />
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="12dp" ns1:cardBackgroundColor="@color/orange_dark" ns1:cardCornerRadius="20dp" ns1:cardElevation="3dp" ns1:strokeColor="#35FFFFFF" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:background="@drawable/bg_header" ns0:orientation="vertical" ns0:padding="15dp">
+                <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="SELAMAT DATANG DI" ns0:textColor="#FFFFE8D5" ns0:textSize="10sp" ns0:textStyle="bold" ns0:letterSpacing="0.09" />
+                <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="6dp" ns0:text="DAPUR PINTAR" ns0:textColor="@android:color/white" ns0:textSize="23sp" ns0:textStyle="bold" ns0:letterSpacing="0.03" />
+                <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="3dp" ns0:text="Teman Memasak Setiap Hari" ns0:textColor="#FFFFF5E8" ns0:textSize="13sp" ns0:textStyle="bold" />
+                <View ns0:layout_width="48dp" ns0:layout_height="3dp" ns0:layout_marginTop="10dp" ns0:background="#FFFFD166" />
+                <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="9dp" ns0:text="Temukan inspirasi, simpan resep favorit, dan nikmati pengalaman memasak yang lebih mudah." ns0:textColor="@android:color/white" ns0:textSize="13sp" ns0:lineSpacingExtra="2dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginTop="17dp" ns0:layout_marginBottom="7dp" ns0:text="AKTIVITAS MEMASAK" ns0:textColor="@color/green" ns0:textSize="10sp" ns0:textStyle="bold" ns0:letterSpacing="0.08" />
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="16dp" ns1:cardElevation="2dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <TextView ns0:id="@+id/btnCookingHistory" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:minHeight="54dp" ns0:paddingStart="13dp" ns0:paddingEnd="13dp" ns0:drawableStart="@android:drawable/ic_menu_recent_history" ns0:drawablePadding="15dp" ns0:drawableTint="@color/green" ns0:gravity="center_vertical" ns0:text="Riwayat Memasak" ns0:textColor="@color/charcoal" ns0:textSize="14sp" ns0:textStyle="bold" ns0:background="?attr/selectableItemBackground" ns0:clickable="true" ns0:focusable="true" />
+        </com.google.android.material.card.MaterialCardView>
+        <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginTop="17dp" ns0:layout_marginBottom="7dp" ns0:text="PENGELOLAAN KONTEN" ns0:textColor="@color/green" ns0:textSize="10sp" ns0:textStyle="bold" ns0:letterSpacing="0.08" />
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="16dp" ns1:cardElevation="2dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <TextView ns0:id="@+id/btnManageRecipes" ns0:layout_width="match_parent" ns0:layout_height="54dp" ns0:paddingStart="13dp" ns0:paddingEnd="13dp" ns0:drawableStart="@android:drawable/ic_menu_manage" ns0:drawablePadding="15dp" ns0:drawableTint="@color/orange" ns0:gravity="center_vertical" ns0:text="Kelola Resep" ns0:textColor="@color/charcoal" ns0:textSize="14sp" ns0:textStyle="bold" ns0:background="?attr/selectableItemBackground" ns0:clickable="true" ns0:focusable="true" />
+        </com.google.android.material.card.MaterialCardView>
+        <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginTop="17dp" ns0:layout_marginBottom="7dp" ns0:text="PENGATURAN &amp; INFORMASI" ns0:textColor="@color/green" ns0:textSize="10sp" ns0:textStyle="bold" ns0:letterSpacing="0.08" />
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="16dp" ns1:cardElevation="2dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:paddingStart="13dp" ns0:paddingEnd="13dp" ns0:paddingTop="5dp" ns0:paddingBottom="5dp">
+                <TextView ns0:id="@+id/btnPrivacy" ns0:layout_width="match_parent" ns0:layout_height="50dp" ns0:paddingStart="5dp" ns0:paddingEnd="5dp" ns0:drawableStart="@android:drawable/ic_lock_lock" ns0:drawablePadding="15dp" ns0:drawableTint="@color/green" ns0:gravity="center_vertical" ns0:text="Kebijakan Privasi" ns0:textColor="@color/charcoal" ns0:textSize="14sp" ns0:textStyle="bold" ns0:background="?attr/selectableItemBackground" ns0:clickable="true" ns0:focusable="true" />
+                <View ns0:layout_width="match_parent" ns0:layout_height="1dp" ns0:background="@color/border" />
+                <TextView ns0:id="@+id/btnTerms" ns0:layout_width="match_parent" ns0:layout_height="50dp" ns0:paddingStart="5dp" ns0:paddingEnd="5dp" ns0:drawableStart="@android:drawable/ic_menu_edit" ns0:drawablePadding="15dp" ns0:drawableTint="@color/orange" ns0:gravity="center_vertical" ns0:text="Syarat &amp; Ketentuan" ns0:textColor="@color/charcoal" ns0:textSize="14sp" ns0:background="?attr/selectableItemBackground" ns0:clickable="true" ns0:focusable="true" />
+                <View ns0:layout_width="match_parent" ns0:layout_height="1dp" ns0:background="@color/border" />
+                <TextView ns0:id="@+id/btnAbout" ns0:layout_width="match_parent" ns0:layout_height="50dp" ns0:paddingStart="5dp" ns0:paddingEnd="5dp" ns0:drawableStart="@android:drawable/ic_menu_info_details" ns0:drawablePadding="15dp" ns0:drawableTint="@color/green" ns0:gravity="center_vertical" ns0:text="Tentang DAPUR PINTAR" ns0:textColor="@color/charcoal" ns0:textSize="14sp" ns0:background="?attr/selectableItemBackground" ns0:clickable="true" ns0:focusable="true" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginTop="17dp" ns0:layout_marginBottom="7dp" ns0:text="DATA APLIKASI" ns0:textColor="@color/green" ns0:textSize="10sp" ns0:textStyle="bold" ns0:letterSpacing="0.08" />
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="16dp" ns1:cardElevation="2dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="12dp">
+                <LinearLayout
+                    ns0:layout_width="match_parent"
+                    ns0:layout_height="wrap_content"
+                    ns0:orientation="horizontal"
+                    ns0:gravity="center"
+                    ns0:weightSum="2">
+
+                    <com.google.android.material.card.MaterialCardView
+                        ns0:layout_width="0dp"
+                        ns0:layout_height="wrap_content"
+                        ns0:layout_weight="1"
+                        ns0:layout_marginEnd="6dp"
+                        ns1:cardBackgroundColor="#FFFFF2E0"
+                        ns1:cardCornerRadius="14dp"
+                        ns1:cardElevation="0dp"
+                        ns1:strokeColor="#FFFFDDB5"
+                        ns1:strokeWidth="1dp">
+
+                        <LinearLayout
+                            ns0:layout_width="match_parent"
+                            ns0:layout_height="wrap_content"
+                            ns0:orientation="vertical"
+                            ns0:padding="12dp">
+
+                            <TextView
+                                ns0:layout_width="wrap_content"
+                                ns0:layout_height="wrap_content"
+                                ns0:text="▤"
+                                ns0:textColor="#FFB96D20"
+                                ns0:textSize="22sp"
+                                ns0:textStyle="bold"/>
+
+                            <TextView
+                                ns0:id="@+id/tvRecipeCount"
+                                ns0:layout_width="match_parent"
+                                ns0:layout_height="wrap_content"
+                                ns0:layout_marginTop="7dp"
+                                ns0:text="—"
+                                ns0:textColor="#FF965414"
+                                ns0:textSize="25sp"
+                                ns0:textStyle="bold"/>
+
+                            <TextView
+                                ns0:layout_width="match_parent"
+                                ns0:layout_height="wrap_content"
+                                ns0:layout_marginTop="2dp"
+                                ns0:text="Data Resep"
+                                ns0:textColor="#FF805D3B"
+                                ns0:textSize="12sp"
+                                ns0:textStyle="bold"/>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView
+                        ns0:layout_width="0dp"
+                        ns0:layout_height="wrap_content"
+                        ns0:layout_weight="1"
+                        ns0:layout_marginStart="6dp"
+                        ns1:cardBackgroundColor="#FFFFF0F2"
+                        ns1:cardCornerRadius="14dp"
+                        ns1:cardElevation="0dp"
+                        ns1:strokeColor="#FFF5D2DA"
+                        ns1:strokeWidth="1dp">
+
+                        <LinearLayout
+                            ns0:layout_width="match_parent"
+                            ns0:layout_height="wrap_content"
+                            ns0:orientation="vertical"
+                            ns0:padding="12dp">
+
+                            <TextView
+                                ns0:layout_width="wrap_content"
+                                ns0:layout_height="wrap_content"
+                                ns0:text="♥"
+                                ns0:textColor="#FFD05270"
+                                ns0:textSize="22sp"
+                                ns0:textStyle="bold"/>
+
+                            <TextView
+                                ns0:id="@+id/tvFavoriteCount"
+                                ns0:layout_width="match_parent"
+                                ns0:layout_height="wrap_content"
+                                ns0:layout_marginTop="7dp"
+                                ns0:text="—"
+                                ns0:textColor="#FFB33E59"
+                                ns0:textSize="25sp"
+                                ns0:textStyle="bold"/>
+
+                            <TextView
+                                ns0:layout_width="match_parent"
+                                ns0:layout_height="wrap_content"
+                                ns0:layout_marginTop="2dp"
+                                ns0:text="Resep Favorit"
+                                ns0:textColor="#FF80505A"
+                                ns0:textSize="12sp"
+                                ns0:textStyle="bold"/>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+
+                <TextView
+                    ns0:id="@+id/tvStorageInfo"
+                    ns0:layout_width="match_parent"
+                    ns0:layout_height="wrap_content"
+                    ns0:layout_marginTop="12dp"
+                    ns0:text="Data resep dan Favorit tersimpan di perangkat Anda."
+                    ns0:textColor="@color/text_secondary"
+                    ns0:textSize="12sp"
+                    ns0:lineSpacingExtra="2dp"/>
+                <TextView ns0:id="@+id/btnClearSearch" ns0:layout_width="match_parent" ns0:layout_height="46dp" ns0:layout_marginTop="3dp" ns0:paddingStart="3dp" ns0:paddingEnd="3dp" ns0:drawableStart="@android:drawable/ic_menu_delete" ns0:drawablePadding="13dp" ns0:drawableTint="@color/orange" ns0:gravity="center_vertical" ns0:text="Hapus Pencarian Tersimpan" ns0:textColor="@color/charcoal" ns0:textSize="13sp" ns0:background="?attr/selectableItemBackground" ns0:clickable="true" ns0:focusable="true" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView ns0:id="@+id/tvProfileVersion" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="16dp" ns0:gravity="center" ns0:text="DAPUR PINTAR" ns0:textColor="@color/text_secondary" ns0:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

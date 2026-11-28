@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="@color/cream" ns0:fillViewport="true" ns0:scrollbars="none">
+    <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="12dp" ns0:paddingBottom="16dp">
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="20dp" ns1:cardElevation="3dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="15dp">
+                <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:background="#E9F5EE" ns0:paddingStart="12dp" ns0:paddingTop="7dp" ns0:paddingEnd="12dp" ns0:paddingBottom="7dp" ns0:text="DAPUR PINTAR  •  AKTIVITAS" ns0:textColor="@color/green_dark" ns0:textSize="10sp" ns0:textStyle="bold" ns0:letterSpacing="0.05" />
+                <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="9dp" ns0:text="Riwayat Memasak" ns0:textColor="@color/charcoal" ns0:textSize="23sp" ns0:textStyle="bold" />
+                <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="4dp" ns0:text="Lihat kembali perjalanan dan resep yang pernah Anda selesaikan." ns0:textColor="@color/text_secondary" ns0:textSize="13sp" ns0:lineSpacingExtra="2dp" />
+                <View ns0:layout_width="48dp" ns0:layout_height="4dp" ns0:layout_marginTop="10dp" ns0:background="@color/orange" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="10dp" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="17dp" ns1:cardElevation="2dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:gravity="center_vertical" ns0:orientation="horizontal" ns0:padding="12dp">
+                <View ns0:layout_width="5dp" ns0:layout_height="38dp" ns0:background="@color/green" />
+                <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_marginStart="13dp" ns0:layout_weight="1" ns0:orientation="vertical">
+                    <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="Total Aktivitas" ns0:textColor="@color/text_secondary" ns0:textSize="12sp" />
+                    <TextView ns0:id="@+id/tvHistoryCount" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="2dp" ns0:text="Memuat riwayat..." ns0:textColor="@color/charcoal" ns0:textSize="16sp" ns0:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="17dp" ns0:gravity="center_vertical" ns0:orientation="horizontal">
+            <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="Aktivitas Memasak" ns0:textColor="@color/charcoal" ns0:textSize="18sp" ns0:textStyle="bold" />
+            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="TERBARU" ns0:textColor="@color/green_dark" ns0:textSize="10sp" ns0:textStyle="bold" ns0:letterSpacing="0.06" />
+        </LinearLayout>
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="9dp" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="17dp" ns1:cardElevation="2dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:id="@+id/historyContainer" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="10dp" />
+        </com.google.android.material.card.MaterialCardView>
+        <TextView ns0:id="@+id/btnDeleteHistory" ns0:layout_width="match_parent" ns0:layout_height="46dp" ns0:layout_marginTop="12dp" ns0:background="?attr/selectableItemBackground" ns0:backgroundTint="#FFF0E5" ns0:clickable="true" ns0:focusable="true" ns0:gravity="center" ns0:padding="9dp" ns0:text="Hapus Semua Riwayat" ns0:textColor="#C44B40" ns0:textSize="13sp" ns0:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

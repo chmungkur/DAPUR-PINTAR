@@ -1,0 +1,6 @@
+termux-setup-storage
+cd /storage/emulated/0/DAPUR-PINTAR
+gradle assembleDebug
+
+# Jika build sukses:
+ls -lh app/build/outputs/apk/debug/app-debug.apk

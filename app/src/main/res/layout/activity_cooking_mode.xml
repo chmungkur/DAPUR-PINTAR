@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="@color/cream" ns0:fillViewport="true" ns0:scrollbars="none">
+    <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="12dp" ns0:paddingBottom="16dp">
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="19dp" ns1:cardElevation="2dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="14dp">
+                <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="DAPUR PINTAR  •  MODE MEMASAK" ns0:textColor="@color/green_dark" ns0:textSize="11sp" ns0:textStyle="bold" ns0:letterSpacing="0.04" />
+                <TextView ns0:id="@+id/tvCookingRecipeName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="8dp" ns0:text="Nama Resep" ns0:textColor="@color/charcoal" ns0:textSize="22sp" ns0:textStyle="bold" ns0:lineSpacingExtra="3dp" />
+                <View ns0:layout_width="48dp" ns0:layout_height="4dp" ns0:layout_marginTop="9dp" ns0:background="@color/orange" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="10dp" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="17dp" ns1:cardElevation="2dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="13dp">
+                <TextView ns0:id="@+id/tvCookingStepCounter" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="LANGKAH 1 DARI 1" ns0:textColor="@color/green_dark" ns0:textSize="12sp" ns0:textStyle="bold" />
+                <ProgressBar ns0:id="@+id/progressCooking" style="?android:attr/progressBarStyleHorizontal" ns0:layout_width="match_parent" ns0:layout_height="9dp" ns0:layout_marginTop="8dp" ns0:max="1" ns0:progress="0" ns0:progressTint="@color/green" ns0:progressBackgroundTint="#EEE5DC" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="17dp" ns0:layout_marginBottom="8dp" ns0:text="Ikuti Langkah Memasak" ns0:textColor="@color/charcoal" ns0:textSize="19sp" ns0:textStyle="bold" />
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="19dp" ns1:cardElevation="3dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <TextView ns0:id="@+id/tvCookingInstruction" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:gravity="center_vertical" ns0:minHeight="140dp" ns0:padding="18dp" ns0:text="Memuat langkah memasak..." ns0:textColor="@color/charcoal" ns0:textSize="17sp" ns0:lineSpacingExtra="6dp" />
+        </com.google.android.material.card.MaterialCardView>
+        <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="10dp" ns0:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton ns0:id="@+id/btnPreviousStep" ns0:layout_width="0dp" ns0:layout_height="46dp" ns0:layout_weight="1" ns0:text="Sebelumnya" ns0:textAllCaps="false" ns0:textColor="@color/charcoal" ns1:backgroundTint="@color/surface" ns1:cornerRadius="14dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp" ns1:elevation="0dp" />
+            <View ns0:layout_width="10dp" ns0:layout_height="1dp" />
+            <com.google.android.material.button.MaterialButton ns0:id="@+id/btnNextStep" ns0:layout_width="0dp" ns0:layout_height="46dp" ns0:layout_weight="1" ns0:text="Berikutnya  →" ns0:textAllCaps="false" ns0:textColor="@android:color/white" ns1:backgroundTint="@color/orange" ns1:cornerRadius="14dp" ns1:elevation="0dp" />
+        </LinearLayout>
+        <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="19dp" ns0:layout_marginBottom="8dp" ns0:text="Timer Memasak" ns0:textColor="@color/charcoal" ns0:textSize="19sp" ns0:textStyle="bold" />
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="19dp" ns1:cardElevation="3dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:gravity="center" ns0:orientation="vertical" ns0:padding="14dp">
+                <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="WAKTU TERSISA" ns0:textColor="@color/text_secondary" ns0:textSize="10sp" ns0:textStyle="bold" ns0:letterSpacing="0.12" />
+                <TextView ns0:id="@+id/tvTimerDisplay" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="3dp" ns0:gravity="center" ns0:text="00:00" ns0:textColor="@color/orange_dark" ns0:textSize="40sp" ns0:textStyle="bold" ns0:fontFamily="@font/inter_bold" />
+                <com.google.android.material.textfield.TextInputLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="10dp" ns1:boxBackgroundColor="@color/surface_soft" ns1:boxBackgroundMode="outline" ns1:boxCornerRadiusTopStart="13dp" ns1:boxCornerRadiusTopEnd="13dp" ns1:boxCornerRadiusBottomStart="13dp" ns1:boxCornerRadiusBottomEnd="13dp" ns1:boxStrokeColor="@color/orange" ns1:hintTextColor="@color/text_secondary">
+                    <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etTimerMinutes" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:hint="Durasi timer dalam menit" ns0:inputType="number" ns0:maxLength="3" ns0:singleLine="true" ns0:textColor="@color/charcoal" ns0:textSize="14sp" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="10dp" ns0:orientation="horizontal">
+                    <com.google.android.material.button.MaterialButton ns0:id="@+id/btnTimerStart" ns0:layout_width="0dp" ns0:layout_height="46dp" ns0:layout_weight="1" ns0:text="Mulai" ns0:textAllCaps="false" ns0:textColor="@android:color/white" ns1:backgroundTint="@color/green" ns1:cornerRadius="13dp" ns1:elevation="0dp" />
+                    <View ns0:layout_width="6dp" ns0:layout_height="1dp" />
+                    <com.google.android.material.button.MaterialButton ns0:id="@+id/btnTimerPause" ns0:layout_width="0dp" ns0:layout_height="46dp" ns0:layout_weight="1" ns0:text="Jeda" ns0:textAllCaps="false" ns0:textColor="@color/charcoal" ns1:backgroundTint="#FFF0E5" ns1:cornerRadius="13dp" ns1:elevation="0dp" />
+                    <View ns0:layout_width="6dp" ns0:layout_height="1dp" />
+                    <com.google.android.material.button.MaterialButton ns0:id="@+id/btnTimerReset" ns0:layout_width="0dp" ns0:layout_height="46dp" ns0:layout_weight="1" ns0:text="Reset" ns0:textAllCaps="false" ns0:textColor="@color/charcoal" ns1:backgroundTint="@color/surface_soft" ns1:cornerRadius="13dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp" ns1:elevation="0dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton ns0:id="@+id/btnCookingDone" ns0:layout_width="match_parent" ns0:layout_height="49dp" ns0:layout_marginTop="14dp" ns0:layout_marginBottom="8dp" ns0:enabled="false" ns0:text="Selesai Memasak" ns0:textAllCaps="false" ns0:textColor="@android:color/white" ns0:textSize="15sp" ns0:textStyle="bold" ns1:backgroundTint="@color/orange" ns1:cornerRadius="16dp" ns1:elevation="1dp" />
+    </LinearLayout>
+</ScrollView>

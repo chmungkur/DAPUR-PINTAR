@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="@color/cream" ns0:fillViewport="true" ns0:clipToPadding="false" ns0:scrollbars="none">
+    <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="12dp" ns0:paddingBottom="16dp">
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="20dp" ns1:cardElevation="3dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="15dp">
+                <TextView ns0:id="@+id/tvDetailCategory" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:background="#E9F5EE" ns0:paddingStart="10dp" ns0:paddingTop="5dp" ns0:paddingEnd="10dp" ns0:paddingBottom="5dp" ns0:textColor="@color/green_dark" ns0:textSize="11sp" ns0:textStyle="bold" />
+                <TextView ns0:id="@+id/tvDetailName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="9dp" ns0:textColor="@color/charcoal" ns0:textSize="25sp" ns0:textStyle="bold" ns0:lineSpacingExtra="3dp" />
+                <TextView ns0:id="@+id/tvDetailMeta" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="7dp" ns0:textColor="@color/orange_dark" ns0:textSize="13sp" ns0:textStyle="bold" />
+                <View ns0:layout_width="match_parent" ns0:layout_height="1dp" ns0:layout_marginTop="11dp" ns0:background="@color/border" />
+                <TextView ns0:id="@+id/tvDetailDescription" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="9dp" ns0:textColor="@color/text_secondary" ns0:textSize="14sp" ns0:lineSpacingExtra="3dp" />
+                <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="13dp" ns0:gravity="center_vertical" ns0:orientation="horizontal">
+                    <Button ns0:id="@+id/btnStartCooking" ns0:layout_width="0dp" ns0:layout_height="46dp" ns0:layout_weight="1" ns0:backgroundTint="@color/green" ns0:minHeight="46dp" ns0:text="Mulai Memasak" ns0:textAllCaps="false" ns0:textColor="@android:color/white" ns0:textSize="14sp" ns0:textStyle="bold" />
+                    <Button ns0:id="@+id/btnFavorite" ns0:layout_width="50dp" ns0:layout_height="46dp" ns0:layout_marginStart="10dp" ns0:backgroundTint="#FFF0E5" ns0:contentDescription="Simpan ke Favorit" ns0:minWidth="0dp" ns0:minHeight="46dp" ns0:padding="0dp" ns0:text="♡" ns0:textAllCaps="false" ns0:textColor="@color/orange" ns0:textSize="26sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="10dp" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="17dp" ns1:cardElevation="2dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:gravity="center_vertical" ns0:orientation="horizontal" ns0:padding="11dp">
+                <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
+                    <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="Jumlah Porsi" ns0:textColor="@color/charcoal" ns0:textSize="15sp" ns0:textStyle="bold" />
+                    <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginTop="3dp" ns0:text="Sesuaikan kebutuhan" ns0:textColor="@color/text_secondary" ns0:textSize="11sp" />
+                </LinearLayout>
+                <Button ns0:id="@+id/btnDecreaseServings" ns0:layout_width="42dp" ns0:layout_height="42dp" ns0:backgroundTint="#FFF0E5" ns0:contentDescription="Kurangi jumlah porsi" ns0:minWidth="0dp" ns0:minHeight="0dp" ns0:padding="0dp" ns0:text="−" ns0:textColor="@color/orange_dark" ns0:textSize="20sp" ns0:gravity="center" ns0:textAlignment="center" ns0:includeFontPadding="false" />
+                <TextView ns0:id="@+id/tvServingCount" ns0:layout_width="80dp" ns0:layout_height="wrap_content" ns0:gravity="center" ns0:text="2 Porsi" ns0:textColor="@color/charcoal" ns0:textSize="15sp" ns0:textStyle="bold" ns0:textAlignment="center" ns0:includeFontPadding="false" />
+                <Button ns0:id="@+id/btnIncreaseServings" ns0:layout_width="42dp" ns0:layout_height="42dp" ns0:backgroundTint="@color/green" ns0:contentDescription="Tambah jumlah porsi" ns0:minWidth="0dp" ns0:minHeight="0dp" ns0:padding="0dp" ns0:text="+" ns0:textColor="@android:color/white" ns0:textSize="20sp" ns0:gravity="center" ns0:textAlignment="center" ns0:includeFontPadding="false" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="17dp" ns0:layout_marginBottom="8dp" ns0:text="Bahan-bahan" ns0:textColor="@color/charcoal" ns0:textSize="19sp" ns0:textStyle="bold" />
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="17dp" ns1:cardElevation="2dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="13dp">
+                <TextView ns0:id="@+id/tvIngredients" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:lineSpacingExtra="5dp" ns0:textColor="@color/charcoal" ns0:textSize="14sp" />
+                <com.google.android.material.button.MaterialButton ns0:id="@+id/btnAddIngredientsToShopping" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="11dp" ns0:text="🛒  Tambahkan Bahan ke Daftar Belanja" ns0:textAllCaps="false" ns0:textStyle="bold" ns0:textSize="13sp" ns1:backgroundTint="@color/green" ns1:cornerRadius="13dp" ns1:elevation="0dp" ns0:minHeight="56dp" ns0:maxLines="2" ns0:singleLine="false" ns0:gravity="center" ns0:textAlignment="center" ns0:paddingStart="12dp" ns0:paddingEnd="12dp" ns0:paddingTop="10dp" ns0:paddingBottom="10dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="17dp" ns0:layout_marginBottom="8dp" ns0:text="Langkah Memasak" ns0:textColor="@color/charcoal" ns0:textSize="19sp" ns0:textStyle="bold" />
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="17dp" ns1:cardElevation="2dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <TextView ns0:id="@+id/tvSteps" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:padding="13dp" ns0:lineSpacingExtra="6dp" ns0:textColor="@color/charcoal" ns0:textSize="14sp" />
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>

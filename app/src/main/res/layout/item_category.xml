@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<com.google.android.material.card.MaterialCardView xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:id="@+id/categoryCard" ns0:layout_width="match_parent" ns0:layout_height="132dp" ns0:layout_margin="4dp" ns0:clickable="true" ns0:focusable="true" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="21dp" ns1:cardElevation="2dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp" ns1:rippleColor="#20F47B35">
+    <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:gravity="center_vertical" ns0:orientation="vertical" ns0:padding="11dp">
+        <TextView ns0:id="@+id/tvCategoryIcon" ns0:layout_width="44dp" ns0:layout_height="44dp" ns0:background="@drawable/bg_category_icon" ns0:gravity="center" ns0:text="🍲" ns0:textSize="24sp" />
+        <TextView ns0:id="@+id/tvCategoryName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="8dp" ns0:ellipsize="end" ns0:maxLines="1" ns0:text="Menu Utama" ns0:textColor="@color/charcoal" ns0:textSize="14sp" ns0:textStyle="bold" />
+        <TextView ns0:id="@+id/tvCategoryRecipes" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="3dp" ns0:text="0 resep" ns0:textColor="@color/text_secondary" ns0:textSize="11sp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android
+local.properties
+*.iml
+.idea/
+
+# Signing credentials
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Environment and secrets
+.env
+.env.*
+secrets.properties
+
+# Logs
+*.log
+
+# Local backups and temporary files
+*.bak
+/60
+/build-error.txt

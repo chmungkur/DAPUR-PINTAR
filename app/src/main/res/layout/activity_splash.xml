@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/splashContent" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:background="@color/cream" android:padding="28dp">
+
+    <FrameLayout android:layout_width="148dp" android:layout_height="148dp" android:background="@drawable/bg_splash_icon" android:elevation="8dp" android:layout_marginBottom="30dp" android:id="@+id/splashLogo">
+
+        <ImageView android:layout_width="112dp" android:layout_height="112dp" android:layout_gravity="center" android:src="@drawable/ic_splash_logo" android:contentDescription="Logo Dapur Pintar" android:scaleType="fitCenter" />
+    </FrameLayout>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DAPUR PINTAR" android:textColor="@color/charcoal" android:textSize="28sp" android:fontFamily="@font/inter_bold" android:letterSpacing="0.06" android:gravity="center" android:id="@+id/splashTitle" />
+
+    <View android:layout_width="56dp" android:layout_height="4dp" android:layout_marginTop="18dp" android:layout_marginBottom="16dp" android:background="@color/yellow" android:id="@+id/splashDivider" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Teman Memasak Setiap Hari." android:textColor="@color/green" android:textSize="16sp" android:fontFamily="@font/inter_semibold" android:gravity="center" android:id="@+id/splashTagline" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Inspirasi memasak untuk setiap hari" android:textColor="@color/text_secondary" android:textSize="13sp" android:fontFamily="@font/inter_regular" android:gravity="center" android:id="@+id/splashSubtitle" />
+
+</LinearLayout>

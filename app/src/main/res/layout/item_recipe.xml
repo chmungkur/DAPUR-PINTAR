@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<com.google.android.material.card.MaterialCardView xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginBottom="8dp" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="18dp" ns1:cardElevation="2dp" ns1:cardUseCompatPadding="false" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+    <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="13dp">
+        <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:gravity="center_vertical" ns0:orientation="horizontal">
+            <TextView ns0:id="@+id/tvCategory" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:background="@drawable/bg_category_badge" ns0:backgroundTint="#E9F5EE" ns0:paddingStart="9dp" ns0:paddingTop="4dp" ns0:paddingEnd="9dp" ns0:paddingBottom="4dp" ns0:text="MENU UTAMA" ns0:textColor="@color/green_dark" ns0:textSize="10sp" ns0:textStyle="bold" ns0:letterSpacing="0.06" />
+            <View ns0:layout_width="0dp" ns0:layout_height="1dp" ns0:layout_weight="1" ns0:layout_marginTop="9dp" />
+            <View ns0:layout_width="7dp" ns0:layout_height="7dp" ns0:background="@drawable/bg_category_icon" />
+        </LinearLayout>
+        <TextView ns0:id="@+id/tvName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="8dp" ns0:fontFamily="@font/inter_bold" ns0:text="Nama Resep" ns0:textColor="@color/charcoal" ns0:textSize="17sp" ns0:textStyle="bold" ns0:lineSpacingExtra="1dp" />
+        <TextView ns0:id="@+id/tvMeta" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="5dp" ns0:text="20 menit • Mudah" ns0:textColor="@color/orange_dark" ns0:textSize="12sp" ns0:textStyle="bold" />
+        <View ns0:layout_width="match_parent" ns0:layout_height="1dp" ns0:layout_marginTop="9dp" ns0:background="@color/border" />
+        <TextView ns0:id="@+id/tvDescription" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="8dp" ns0:maxLines="2" ns0:ellipsize="end" ns0:text="Deskripsi resep" ns0:textColor="@color/text_secondary" ns0:textSize="12sp" ns0:lineSpacingExtra="2dp" />
+        <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="9dp" ns0:gravity="end" ns0:text="Lihat Resep  ›" ns0:textColor="@color/green_dark" ns0:textSize="11sp" ns0:textStyle="bold" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

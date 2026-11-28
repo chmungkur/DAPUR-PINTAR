@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:orientation="vertical" ns0:background="@color/cream" ns0:padding="12dp">
+
+    
+    <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="16dp" ns1:cardElevation="1dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+
+        <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:gravity="center_vertical" ns0:orientation="horizontal" ns0:padding="10dp">
+
+            <com.google.android.material.button.MaterialButton ns0:id="@+id/btnBackShopping" ns0:layout_width="42dp" ns0:layout_height="42dp" ns0:minWidth="0dp" ns0:minHeight="0dp" ns0:padding="0dp" ns0:text="←" ns0:textColor="@color/charcoal" ns0:textSize="23sp" ns1:backgroundTint="#FFF0E5" ns1:cornerRadius="12dp" ns1:elevation="0dp" />
+
+            <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_marginStart="11dp" ns0:layout_weight="1" ns0:orientation="vertical">
+
+                <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="DAPUR PINTAR" ns0:textColor="@color/green_dark" ns0:textSize="10sp" ns0:textStyle="bold" ns0:letterSpacing="0.08" />
+
+                <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="Daftar Belanja" ns0:textColor="@color/charcoal" ns0:textSize="19sp" ns0:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    
+    <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="9dp" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="13dp" ns1:cardElevation="1dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+
+        <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:gravity="center_vertical" ns0:orientation="horizontal" ns0:padding="12dp">
+
+            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="PROGRES" ns0:textColor="@color/text_secondary" ns0:textSize="10sp" ns0:textStyle="bold" />
+
+            <TextView ns0:id="@+id/tvShoppingSummary" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_marginStart="12dp" ns0:layout_weight="1" ns0:gravity="end" ns0:text="0 belum dibeli • 0 sudah dibeli" ns0:textColor="@color/green_dark" ns0:textSize="13sp" ns0:textStyle="bold" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    
+    <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="9dp" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="15dp" ns1:cardElevation="1dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+
+        <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="12dp">
+
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:gravity="center_vertical" ns0:orientation="horizontal">
+
+                <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:orientation="vertical">
+
+                    <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="Tambah Bahan" ns0:textColor="@color/charcoal" ns0:textSize="15sp" ns0:textStyle="bold" />
+
+                    <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="Catat kebutuhan belanja tambahan" ns0:textColor="@color/text_secondary" ns0:textSize="10sp" />
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton ns0:id="@+id/btnToggleShoppingForm" ns0:layout_width="wrap_content" ns0:layout_height="38dp" ns0:minHeight="0dp" ns0:text="+ Tambah" ns0:textAllCaps="false" ns0:textSize="11sp" ns1:backgroundTint="@color/orange" ns1:cornerRadius="11dp" ns1:elevation="0dp" />
+            </LinearLayout>
+
+            <LinearLayout ns0:id="@+id/llShoppingForm" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:visibility="gone">
+
+                <EditText ns0:id="@+id/etShoppingIngredient" ns0:layout_width="match_parent" ns0:layout_height="48dp" ns0:layout_marginTop="12dp" ns0:background="@drawable/bg_input_field" ns0:hint="Nama bahan, misalnya bawang putih" ns0:inputType="textCapSentences" ns0:paddingStart="12dp" ns0:paddingEnd="12dp" ns0:textColor="@color/charcoal" ns0:textColorHint="@color/text_secondary" ns0:textSize="13sp" />
+
+                <EditText ns0:id="@+id/etShoppingQuantity" ns0:layout_width="match_parent" ns0:layout_height="48dp" ns0:layout_marginTop="8dp" ns0:background="@drawable/bg_input_field" ns0:hint="Jumlah / satuan (opsional)" ns0:inputType="textCapSentences" ns0:paddingStart="12dp" ns0:paddingEnd="12dp" ns0:textColor="@color/charcoal" ns0:textColorHint="@color/text_secondary" ns0:textSize="13sp" />
+
+                <com.google.android.material.button.MaterialButton ns0:id="@+id/btnAddShoppingItem" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="9dp" ns0:text="Tambah ke Daftar" ns0:textAllCaps="false" ns0:textSize="13sp" ns0:textStyle="bold" ns1:backgroundTint="@color/orange" ns1:cornerRadius="12dp" ns1:elevation="0dp" ns0:minHeight="56dp" ns0:maxLines="2" ns0:singleLine="false" ns0:gravity="center" ns0:textAlignment="center" ns0:paddingStart="12dp" ns0:paddingEnd="12dp" ns0:paddingTop="10dp" ns0:paddingBottom="10dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    
+    <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="13dp" ns0:gravity="center_vertical" ns0:orientation="horizontal">
+
+        <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:text="Bahan yang Dibutuhkan" ns0:textColor="@color/charcoal" ns0:textSize="15sp" ns0:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton ns0:id="@+id/btnClearPurchased" ns0:layout_width="wrap_content" ns0:layout_height="36dp" ns0:minHeight="0dp" ns0:paddingStart="9dp" ns0:paddingEnd="9dp" ns0:text="Bersihkan Dibeli" ns0:textAllCaps="false" ns0:textColor="@color/orange_dark" ns0:textSize="10sp" ns1:backgroundTint="#FFF0E5" ns1:cornerRadius="10dp" ns1:strokeColor="#F2D7C5" ns1:strokeWidth="1dp" ns1:elevation="0dp" />
+    </LinearLayout>
+
+    <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="Centang bahan setelah dibeli." ns0:textColor="@color/text_secondary" ns0:textSize="10sp" />
+
+    
+    <TextView ns0:id="@+id/tvShoppingEmpty" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="12dp" ns0:background="@drawable/bg_input_field" ns0:gravity="center" ns0:padding="20dp" ns0:text="Daftar belanja masih kosong.\n\nTambahkan bahan secara manual atau ambil dari resep dan menu mingguan." ns0:textColor="@color/text_secondary" ns0:textSize="12sp" ns0:lineSpacingExtra="4dp" ns0:visibility="gone" />
+
+    
+    <androidx.recyclerview.widget.RecyclerView ns0:id="@+id/rvShoppingList" ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1" ns0:layout_marginTop="8dp" ns0:clipToPadding="false" ns0:paddingBottom="8dp" />
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:orientation="vertical" ns0:background="@color/cream" ns0:paddingStart="12dp" ns0:paddingEnd="12dp" ns0:paddingTop="12dp" ns0:paddingBottom="8dp" ns0:layout_marginTop="16dp">
+    <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardBackgroundColor="@color/orange_dark" ns1:cardCornerRadius="20dp" ns1:cardElevation="3dp" ns1:strokeColor="#35FFFFFF" ns1:strokeWidth="1dp">
+        <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:background="@drawable/bg_header" ns0:orientation="vertical" ns0:padding="15dp">
+            <TextView ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:text="DAPUR PINTAR  •  KOLEKSI PRIBADI" ns0:textColor="#FFFFE8D5" ns0:textSize="10sp" ns0:textStyle="bold" ns0:letterSpacing="0.07" />
+            <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="8dp" ns0:text="Resep Favorit" ns0:textColor="@android:color/white" ns0:textSize="24sp" ns0:textStyle="bold" />
+            <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="4dp" ns0:text="Simpan inspirasi hidangan kesukaanmu dan temukan kembali kapan saja." ns0:textColor="#FFFFE9D8" ns0:textSize="13sp" ns0:lineSpacingExtra="2dp" />
+            <TextView ns0:id="@+id/tvFavoriteCount" ns0:layout_width="wrap_content" ns0:layout_height="wrap_content" ns0:layout_marginTop="10dp" ns0:background="@drawable/bg_category_badge" ns0:paddingStart="14dp" ns0:paddingEnd="14dp" ns0:paddingTop="6dp" ns0:paddingBottom="6dp" ns0:text="0 resep tersimpan" ns0:textColor="@android:color/white" ns0:textSize="12sp" ns0:textStyle="bold" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="23dp" ns0:gravity="center_vertical" ns0:orientation="horizontal">
+        <View ns0:layout_width="4dp" ns0:layout_height="29dp" ns0:background="@color/green" />
+        <LinearLayout ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_marginStart="10dp" ns0:layout_weight="1" ns0:orientation="vertical">
+            <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="Koleksi Masakanmu" ns0:textColor="@color/charcoal" ns0:textSize="17sp" ns0:textStyle="bold" />
+            <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="1dp" ns0:text="Resep yang kamu tandai sebagai favorit." ns0:textColor="@color/text_secondary" ns0:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView ns0:id="@+id/tvFavoriteEmpty" ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1" ns0:layout_marginTop="9dp" ns0:background="@drawable/bg_input_field" ns0:gravity="center" ns0:padding="18dp" ns0:text="♡\n\nBelum Ada Resep Favorit\n\nSimpan resep yang kamu sukai agar mudah ditemukan kembali." ns0:textColor="@color/charcoal" ns0:textSize="14sp" ns0:lineSpacingExtra="4dp" />
+    <androidx.recyclerview.widget.RecyclerView ns0:id="@+id/rvFavorites" ns0:layout_width="match_parent" ns0:layout_height="0dp" ns0:layout_weight="1" ns0:layout_marginTop="9dp" ns0:clipToPadding="false" ns0:paddingBottom="12dp" ns0:overScrollMode="never" />
+</LinearLayout>

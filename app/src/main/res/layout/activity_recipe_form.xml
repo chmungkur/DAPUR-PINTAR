@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:ns0="http://schemas.android.com/apk/res/android" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns0:layout_width="match_parent" ns0:layout_height="match_parent" ns0:background="@color/cream" ns0:fillViewport="true" ns0:clipToPadding="false">
+    <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="17dp" ns0:paddingBottom="16dp">
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="19dp" ns1:cardElevation="1dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:gravity="center_vertical" ns0:orientation="horizontal" ns0:padding="12dp">
+                <com.google.android.material.button.MaterialButton ns0:id="@+id/btnFormBack" style="@style/Widget.MaterialComponents.Button.TextButton" ns0:layout_width="wrap_content" ns0:layout_height="43dp" ns0:minWidth="0dp" ns0:text="‹  Kembali" ns0:textAllCaps="false" ns0:textColor="@color/orange_dark" ns0:textSize="13sp" ns0:textStyle="bold" />
+                <TextView ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:gravity="end|center_vertical" ns0:text="DAPUR PINTAR" ns0:textColor="@color/green_dark" ns0:textSize="10sp" ns0:textStyle="bold" ns0:letterSpacing="0.08" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="20dp" ns0:text="FORMULIR RESEP" ns0:textColor="@color/green_dark" ns0:textSize="10sp" ns0:textStyle="bold" ns0:letterSpacing="0.12" />
+        <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="5dp" ns0:text="Informasi Resep" ns0:textColor="@color/charcoal" ns0:textSize="26sp" ns0:textStyle="bold" />
+        <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="5dp" ns0:text="Lengkapi informasi resep dengan jelas agar mudah dipahami dan dipraktikkan." ns0:textColor="@color/text_secondary" ns0:textSize="12sp" ns0:lineSpacingExtra="3dp" />
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="20dp" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="20dp" ns1:cardElevation="1dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp">
+                <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="01  IDENTITAS RESEP" ns0:textColor="@color/green_dark" ns0:textSize="11sp" ns0:textStyle="bold" ns0:letterSpacing="0.07" />
+                <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="15dp" ns0:hint="Nama resep" ns1:boxCornerRadiusTopStart="13dp" ns1:boxCornerRadiusTopEnd="13dp" ns1:boxCornerRadiusBottomStart="13dp" ns1:boxCornerRadiusBottomEnd="13dp" ns1:boxStrokeColor="@color/orange">
+                    <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etRecipeName" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:inputType="textCapSentences" ns0:maxLines="2" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="10dp" ns0:hint="Kategori, misalnya Menu Utama" ns1:boxCornerRadiusTopStart="13dp" ns1:boxCornerRadiusTopEnd="13dp" ns1:boxCornerRadiusBottomStart="13dp" ns1:boxCornerRadiusBottomEnd="13dp" ns1:boxStrokeColor="@color/orange">
+                    <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etRecipeCategory" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:inputType="textCapWords" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="10dp" ns0:hint="Deskripsi resep" ns1:boxCornerRadiusTopStart="13dp" ns1:boxCornerRadiusTopEnd="13dp" ns1:boxCornerRadiusBottomStart="13dp" ns1:boxCornerRadiusBottomEnd="13dp" ns1:boxStrokeColor="@color/orange">
+                    <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etRecipeDescription" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:gravity="top" ns0:inputType="textCapSentences|textMultiLine" ns0:minLines="3" ns0:maxLines="5" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="14dp" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="20dp" ns1:cardElevation="1dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp">
+                <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="02  WAKTU DAN PORSI" ns0:textColor="@color/green_dark" ns0:textSize="11sp" ns0:textStyle="bold" ns0:letterSpacing="0.07" />
+                <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="15dp" ns0:orientation="horizontal">
+                    <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginEnd="5dp" ns0:hint="Persiapan (menit)" ns1:boxCornerRadiusTopStart="12dp" ns1:boxCornerRadiusTopEnd="12dp" ns1:boxCornerRadiusBottomStart="12dp" ns1:boxCornerRadiusBottomEnd="12dp" ns1:boxStrokeColor="@color/orange">
+                        <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etPrepMinutes" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:inputType="number" ns0:maxLength="4" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                    <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" ns0:layout_width="0dp" ns0:layout_height="wrap_content" ns0:layout_weight="1" ns0:layout_marginStart="5dp" ns0:hint="Memasak (menit)" ns1:boxCornerRadiusTopStart="12dp" ns1:boxCornerRadiusTopEnd="12dp" ns1:boxCornerRadiusBottomStart="12dp" ns1:boxCornerRadiusBottomEnd="12dp" ns1:boxStrokeColor="@color/orange">
+                        <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etCookMinutes" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:inputType="number" ns0:maxLength="4" />
+                    </com.google.android.material.textfield.TextInputLayout>
+                </LinearLayout>
+                <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="14dp" ns0:text="Tingkat Kesulitan" ns0:textColor="@color/charcoal" ns0:textSize="13sp" ns0:textStyle="bold" />
+                <Spinner ns0:id="@+id/spRecipeDifficulty" ns0:layout_width="match_parent" ns0:layout_height="52dp" ns0:layout_marginTop="7dp" ns0:background="@drawable/bg_input_field" ns0:paddingStart="12dp" ns0:paddingEnd="12dp" />
+                <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="11dp" ns0:hint="Jumlah porsi" ns1:boxCornerRadiusTopStart="12dp" ns1:boxCornerRadiusTopEnd="12dp" ns1:boxCornerRadiusBottomStart="12dp" ns1:boxCornerRadiusBottomEnd="12dp" ns1:boxStrokeColor="@color/orange">
+                    <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etRecipeServings" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:inputType="number" ns0:maxLength="3" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="14dp" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="20dp" ns1:cardElevation="1dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp">
+                <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="03  BAHAN-BAHAN" ns0:textColor="@color/green_dark" ns0:textSize="11sp" ns0:textStyle="bold" ns0:letterSpacing="0.07" />
+                <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="6dp" ns0:text="Tuliskan setiap bahan pada baris terpisah, sertakan jumlah dan satuannya." ns0:textColor="@color/text_secondary" ns0:textSize="11sp" ns0:lineSpacingExtra="3dp" />
+                <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="13dp" ns0:hint="Satu bahan pada setiap baris" ns1:boxCornerRadiusTopStart="13dp" ns1:boxCornerRadiusTopEnd="13dp" ns1:boxCornerRadiusBottomStart="13dp" ns1:boxCornerRadiusBottomEnd="13dp" ns1:boxStrokeColor="@color/orange">
+                    <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etRecipeIngredients" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:gravity="top" ns0:inputType="textCapSentences|textMultiLine" ns0:minLines="5" ns0:maxLines="12" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="14dp" ns1:cardBackgroundColor="@color/surface" ns1:cardCornerRadius="20dp" ns1:cardElevation="1dp" ns1:strokeColor="@color/border" ns1:strokeWidth="1dp">
+            <LinearLayout ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:orientation="vertical" ns0:padding="16dp">
+                <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:text="04  LANGKAH MEMASAK" ns0:textColor="@color/green_dark" ns0:textSize="11sp" ns0:textStyle="bold" ns0:letterSpacing="0.07" />
+                <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="6dp" ns0:text="Tuliskan petunjuk secara berurutan dan mudah diikuti." ns0:textColor="@color/text_secondary" ns0:textSize="11sp" />
+                <com.google.android.material.textfield.TextInputLayout style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="13dp" ns0:hint="Tuliskan langkah secara berurutan" ns1:boxCornerRadiusTopStart="13dp" ns1:boxCornerRadiusTopEnd="13dp" ns1:boxCornerRadiusBottomStart="13dp" ns1:boxCornerRadiusBottomEnd="13dp" ns1:boxStrokeColor="@color/orange">
+                    <com.google.android.material.textfield.TextInputEditText ns0:id="@+id/etRecipeSteps" ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:gravity="top" ns0:inputType="textCapSentences|textMultiLine" ns0:minLines="6" ns0:maxLines="15" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView ns0:layout_width="match_parent" ns0:layout_height="wrap_content" ns0:layout_marginTop="17dp" ns0:gravity="center" ns0:text="Pastikan informasi resep sudah benar sebelum disimpan." ns0:textColor="@color/text_secondary" ns0:textSize="11sp" />
+        <com.google.android.material.button.MaterialButton ns0:id="@+id/btnSaveRecipe" ns0:layout_width="match_parent" ns0:layout_height="54dp" ns0:layout_marginTop="12dp" ns0:text="Simpan Resep" ns0:textAllCaps="false" ns0:textSize="14sp" ns0:textStyle="bold" ns1:cornerRadius="15dp" ns1:backgroundTint="@color/orange" ns1:elevation="1dp" />
+    </LinearLayout>
+</ScrollView>

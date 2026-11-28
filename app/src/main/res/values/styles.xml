@@ -1,0 +1,50 @@
+<resources>
+    <color name="orange">#F47B35</color>
+    <color name="orange_dark">#D95D24</color>
+    <color name="orange_light">#FFAA65</color>
+    <color name="green">#39966B</color>
+    <color name="green_dark">#287653</color>
+    <color name="yellow">#FFD166</color>
+    <color name="cream">#FFF5E8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_soft">#FFF9F2</color>
+    <color name="charcoal">#30343B</color>
+    <color name="text_secondary">#74777D</color>
+    <color name="border">#E9DED2</color>
+
+    <style name="Theme.DapurPintar" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/orange</item>
+        <item name="colorPrimaryVariant">@color/orange_dark</item>
+        <item name="colorSecondary">@color/green</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/charcoal</item>
+        <item name="android:colorAccent">@color/orange</item>
+        <item name="android:windowBackground">@color/cream</item>
+        <item name="android:statusBarColor">@color/cream</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+    </style>
+    <style name="Theme.DapurPintar.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/cream</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.DapurPintar</item>
+    </style>
+
+    <style name="NavbarTextInactive" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="NavbarTextActive" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+</resources>

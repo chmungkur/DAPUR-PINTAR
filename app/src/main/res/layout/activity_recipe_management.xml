@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/cream"
+    android:padding="12dp">
+
+    <!-- HEADER -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/surface"
+        app:cardCornerRadius="15dp"
+        app:cardElevation="1dp"
+        app:strokeColor="@color/border"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="9dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnManageBack"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="43dp"
+                android:layout_height="43dp"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:padding="0dp"
+                android:text="←"
+                android:textAllCaps="false"
+                android:textColor="@color/charcoal"
+                android:textSize="22sp"
+                app:cornerRadius="12dp"
+                app:backgroundTint="#FFF0E5"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:text="Kelola Resep"
+                android:textColor="@color/charcoal"
+                android:textSize="19sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DAPUR PINTAR"
+                android:textColor="@color/green_dark"
+                android:textSize="9sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.06"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- SEARCH -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Cari nama atau kategori resep"
+        app:boxBackgroundColor="@color/surface"
+        app:boxBackgroundMode="outline"
+        app:boxCornerRadiusTopStart="13dp"
+        app:boxCornerRadiusTopEnd="13dp"
+        app:boxCornerRadiusBottomStart="13dp"
+        app:boxCornerRadiusBottomEnd="13dp"
+        app:boxStrokeColor="@color/green"
+        app:hintTextColor="@color/text_secondary"
+        app:startIconDrawable="@android:drawable/ic_menu_search"
+        app:startIconTint="@color/green">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etManageSearch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:singleLine="true"
+            android:imeOptions="actionSearch"
+            android:paddingTop="9dp"
+            android:paddingBottom="9dp"
+            android:textColor="@color/charcoal"
+            android:textSize="13sp"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- SUMMARY -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:cardBackgroundColor="#EAF5EE"
+        app:cardCornerRadius="11dp"
+        app:cardElevation="0dp"
+        app:strokeColor="#D7EBDD"
+        app:strokeWidth="1dp">
+
+        <TextView
+            android:id="@+id/tvManageCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="Memuat resep..."
+            android:textColor="@color/green_dark"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- ACTIONS -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="9dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAddRecipe"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="5dp"
+            android:text="+ Tambah Resep"
+            android:textAllCaps="false"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/orange"
+            app:cornerRadius="12dp"
+            app:elevation="0dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnOnlineUpdate"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            android:layout_weight="1"
+            android:layout_marginStart="5dp"
+            android:minWidth="0dp"
+            android:text="↻ Pembaruan Online"
+            android:textAllCaps="false"
+            android:textColor="@color/green_dark"
+            android:textSize="11sp"
+            app:cornerRadius="12dp"
+            app:strokeColor="@color/green"
+            app:strokeWidth="1dp"/>
+    </LinearLayout>
+
+    <!-- LIST TITLE -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="2dp"
+        android:text="Koleksi Resep"
+        android:textColor="@color/charcoal"
+        android:textSize="15sp"
+        android:textStyle="bold"/>
+
+    <!-- RECIPE LIST -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvManageRecipes"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="6dp"
+        android:clipToPadding="false"
+        android:paddingBottom="8dp"
+        android:overScrollMode="never"/>
+</LinearLayout>
